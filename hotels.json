@@ -1,0 +1,143 @@
+[
+    {
+        "id": 1,
+        "name": "Ocean View Resort",
+        "location": "Bali",
+        "price": 850000,
+        "rating": 4.8,
+        "image": "https://images.unsplash.com/photo-1501117716987-c8e99b2c1a5f?auto=format&fit=crop&w=900&q=80",
+        "gallery": [
+            "https://images.unsplash.com/photo-1501117716987-c8e99b2c1a5f?auto=format&fit=crop&w=900&q=80",
+            "https://images.unsplash.com/photo-1519823548650-7ce1fb189f81?auto=format&fit=crop&w=900&q=80",
+            "https://images.unsplash.com/photo-1496417263034-38ec4f0b665a?auto=format&fit=crop&w=900&q=80"
+        ],
+        "facilities": [
+            "Kolam Renang",
+            "Wi-Fi",
+            "Restoran",
+            "Parkir Gratis",
+            "AC",
+            "Spa"
+        ],
+        "address": "Jl. Sunset Beach No. 21, Kuta, Bali",
+        "phone": "+62 812 3333 9876",
+        "map_url": "https://www.google.com/maps/search/Bali",
+        "description": "Resort mewah dengan pemandangan langsung ke laut, fasilitas lengkap, dan akses pantai pribadi."
+    },
+    {
+        "id": 2,
+        "name": "Mountain Retreat Lodge",
+        "location": "Bandung",
+        "price": 560000,
+        "rating": 4.5,
+        "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+        "gallery": [
+            "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+            "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
+            "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=900&q=80"
+        ],
+        "facilities": [
+            "Wi-Fi",
+            "Pemanas Ruangan",
+            "Pemandangan Gunung",
+            "Parkir"
+        ],
+        "address": "Jl. Dago Pakar No. 45, Bandung",
+        "phone": "+62 812 4000 8877",
+        "map_url": "https://www.google.com/maps/search/Bandung",
+        "description": "Penginapan bernuansa alam dengan panorama pegunungan yang sejuk dan tenang."
+    },
+    {
+        "id": 3,
+        "name": "CityLight Hotel",
+        "location": "Jakarta",
+        "price": 780000,
+        "rating": 4.4,
+        "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80",
+        "gallery": [
+            "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80",
+            "https://images.unsplash.com/photo-1535827841776-24afc1e255ac?auto=format&fit=crop&w=900&q=80",
+            "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80"
+        ],
+        "facilities": [
+            "Wi-Fi",
+            "Gym",
+            "Restoran",
+            "Room Service 24 Jam"
+        ],
+        "address": "Jl. Sudirman No. 101, Jakarta Pusat",
+        "phone": "+62 811 2345 987",
+        "map_url": "https://www.google.com/maps/search/Jakarta",
+        "description": "Hotel modern di pusat kota dengan akses strategis ke perkantoran dan mall."
+    },
+    {
+        "id": 4,
+        "name": "Sunrise Villa",
+        "location": "Lombok",
+        "price": 950000,
+        "rating": 4.9,
+        "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+        "gallery": [
+            "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+            "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=900&q=80",
+            "https://images.unsplash.com/photo-1542317854-8f8d9d380ab1?auto=format&fit=crop&w=900&q=80"
+        ],
+        "facilities": [
+            "Private Pool",
+            "Wi-Fi",
+            "Sarapan",
+            "AC",
+            "Restoran"
+        ],
+        "address": "Jl. Pantai Senggigi No. 44, Lombok",
+        "phone": "+62 813 9988 6677",
+        "map_url": "https://www.google.com/maps/search/Lombok",
+        "description": "Villa modern dengan pemandangan sunrise yang sangat indah dan fasilitas premium."
+    },
+    {
+        "id": 5,
+        "name": "Green Garden Inn",
+        "location": "Bogor",
+        "price": 430000,
+        "rating": 4.2,
+        "image": "https://images.unsplash.com/photo-1507086182425-74e512b57f07?auto=format&fit=crop&w=900&q=80",
+        "gallery": [
+            "https://images.unsplash.com/photo-1507086182425-74e512b57f07?auto=format&fit=crop&w=900&q=80",
+            "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
+            "https://images.unsplash.com/photo-1501045661006-fcebe0257c3f?auto=format&fit=crop&w=900&q=80"
+        ],
+        "facilities": [
+            "Taman",
+            "Wi-Fi",
+            "Kantin",
+            "Parkir"
+        ],
+        "address": "Jl. Raya Puncak KM 39, Bogor",
+        "phone": "+62 812 7755 0099",
+        "map_url": "https://www.google.com/maps/search/Bogor",
+        "description": "Penginapan dengan suasana hijau dan udara sejuk, cocok untuk relaksasi."
+    },
+    {
+        "id": 6,
+        "name": "Royal Heritage Hotel",
+        "location": "Yogyakarta",
+        "price": 690000,
+        "rating": 4.7,
+        "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=80",
+        "gallery": [
+            "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=80",
+            "https://images.unsplash.com/photo-1582719481081-c09a0f1ba4d2?auto=format&fit=crop&w=900&q=80",
+            "https://images.unsplash.com/photo-1591066520439-2df877b1c1bb?auto=format&fit=crop&w=900&q=80"
+        ],
+        "facilities": [
+            "Wi-Fi",
+            "Restoran",
+            "Spa",
+            "Staff Ramah"
+        ],
+        "address": "Jl. Malioboro No. 11, Yogyakarta",
+        "phone": "+62 812 3344 5566",
+        "map_url": "https://www.google.com/maps/search/Yogyakarta",
+        "description": "Hotel bernuansa budaya Jawa klasik dengan fasilitas modern dan pelayanan ramah."
+    }
+]
